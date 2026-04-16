@@ -56,12 +56,16 @@ export default function Navbar() {
         <div className="hidden md:flex items-center gap-3">
           <a
             href={APP_LOGIN_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-sm text-[#9ba3bf] hover:text-[#f0f4ff] transition-colors px-3 py-1.5"
           >
             Log in
           </a>
           <a
             href={APP_SIGNUP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-sm font-semibold bg-[#0074c5] hover:bg-[#0ea5e9] text-white px-4 py-2 rounded-lg transition-all duration-200 hover:shadow-[0_0_20px_#0074c540]"
           >
             Get started free
@@ -116,6 +120,8 @@ export default function Navbar() {
             <li className="pt-2 border-t border-[#252540] mt-2">
               <a
                 href={APP_LOGIN_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="block py-2 text-[#9ba3bf] hover:text-[#f0f4ff] transition-colors"
               >
                 Log in
@@ -124,6 +130,8 @@ export default function Navbar() {
             <li>
               <a
                 href={APP_SIGNUP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="block py-2 font-semibold text-[#0ea5e9]"
               >
                 Get started free →

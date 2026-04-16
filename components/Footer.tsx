@@ -35,6 +35,8 @@ export default function Footer() {
             </p>
             <a
               href={APP_SIGNUP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-block mt-4 text-sm font-semibold text-[#0074c5] hover:text-[#0ea5e9] transition-colors"
             >
               Get started free →
@@ -93,6 +95,8 @@ export default function Footer() {
               <li>
                 <a
                   href="https://mbaku-preparatory.vercel.app/login"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-sm text-[#9ba3bf] hover:text-[#f0f4ff] transition-colors"
                 >
                   Log in
@@ -101,6 +105,8 @@ export default function Footer() {
               <li>
                 <a
                   href="https://mbaku-preparatory.vercel.app/signup"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-sm text-[#9ba3bf] hover:text-[#f0f4ff] transition-colors"
                 >
                   Sign up free

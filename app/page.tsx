@@ -61,6 +61,8 @@ export default function HomePage() {
               <div className="flex flex-col sm:flex-row gap-3">
                 <a
                   href={APP_SIGNUP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 bg-[#0074c5] hover:bg-[#0ea5e9] text-white font-semibold px-7 py-3.5 rounded-lg transition-all duration-200 hover:shadow-[0_0_30px_#0074c550] text-base"
                 >
                   Start preparing free <span aria-hidden="true">→</span>
@@ -77,6 +79,8 @@ export default function HomePage() {
                 No credit card needed.{" "}
                 <a
                   href={APP_LOGIN_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-[#0074c5] hover:text-[#0ea5e9] underline underline-offset-4 transition-colors"
                 >
                   Already have an account?
@@ -325,7 +329,7 @@ export default function HomePage() {
             Stop walking into games blind. Mbaku Preparatory gives you the intelligence to prepare like a professional — in minutes.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <a href={APP_SIGNUP_URL} className="inline-flex items-center justify-center gap-2 bg-white hover:bg-[#f0f4ff] text-[#0074c5] font-bold px-8 py-4 rounded-lg transition-all duration-200 hover:shadow-xl text-base">
+            <a href={APP_SIGNUP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-white hover:bg-[#f0f4ff] text-[#0074c5] font-bold px-8 py-4 rounded-lg transition-all duration-200 hover:shadow-xl text-base">
               Start preparing free →
             </a>
             <Link href="/how-it-works" className="inline-flex items-center justify-center gap-2 border-2 border-white/40 hover:border-white text-white font-semibold px-8 py-4 rounded-lg transition-all duration-200 text-base">

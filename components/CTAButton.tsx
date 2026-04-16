@@ -34,7 +34,9 @@ export default function CTAButton({
 
   const classes = `inline-flex items-center gap-2 rounded-lg ${sizeClasses[size]} ${variantClasses[variant]} ${className}`;
 
-  if (external) {
+  const isExternal = external || href.startsWith("http");
+
+  if (isExternal) {
     return (
       <a href={href} className={classes} target="_blank" rel="noopener noreferrer">
         {children}
