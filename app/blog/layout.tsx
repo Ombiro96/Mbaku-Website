@@ -28,6 +28,8 @@ export default function BlogLayout({
               </p>
               <a
                 href={APP_SIGNUP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="block w-full text-center bg-[#0074c5] hover:bg-[#0ea5e9] text-white font-semibold text-sm px-4 py-2.5 rounded-lg transition-all duration-200"
               >
                 Try Mbaku free →

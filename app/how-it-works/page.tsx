@@ -257,6 +257,8 @@ export default function HowItWorksPage() {
           </p>
           <a
             href={APP_SIGNUP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 bg-[#0074c5] hover:bg-[#0ea5e9] text-white font-bold px-8 py-4 rounded-lg transition-all duration-200 hover:shadow-[0_0_30px_#0074c550]"
           >
             Get started free →

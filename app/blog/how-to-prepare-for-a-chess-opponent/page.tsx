@@ -235,6 +235,8 @@ export default function BlogPost1() {
             </p>
             <a
               href={APP_SIGNUP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-[#0074c5] hover:bg-[#0ea5e9] text-white font-semibold text-sm px-5 py-2.5 rounded-lg transition-all duration-200"
             >
               Start preparing free →

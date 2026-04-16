@@ -124,6 +124,8 @@ export default function FAQPage() {
               </Link>
               <a
                 href={APP_SIGNUP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 border border-[#2e2e55] hover:border-[#0074c5] text-[#f0f4ff] font-semibold px-6 py-3 rounded-lg transition-all duration-200 hover:bg-[#0074c510]"
               >
                 Try it free
